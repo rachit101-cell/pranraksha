@@ -1,0 +1,78 @@
+{
+  "expo": {
+    "name": "PranRaksha",
+    "slug": "pranraksha",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "PranRaksha needs your location to detect crashes and dispatch emergency services.",
+          "locationAlwaysPermission": "PranRaksha uses background location to monitor for crashes even when the app is closed.",
+          "locationWhenInUsePermission": "PranRaksha needs your location to find nearby emergency services."
+        }
+      ],
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "PranRaksha uses motion sensors to automatically detect road crashes."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#1D9E75"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "PranRaksha uses the camera to provide AR first-aid guidance."
+        }
+      ]
+    ],
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.pranraksha.app",
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_KEY"
+        }
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "VIBRATE",
+        "RECEIVE_BOOT_COMPLETED",
+        "FOREGROUND_SERVICE"
+      ]
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.pranraksha.app",
+      "config": {
+        "googleMapsApiKey": "YOUR_GOOGLE_MAPS_KEY"
+      },
+      "infoPlist": {
+        "NSMotionUsageDescription": "PranRaksha uses motion sensors to detect road crashes automatically.",
+        "UIBackgroundModes": ["location", "fetch", "processing"]
+      }
+    },
+    "extra": {
+      "BACKEND_URL": "https://pranraksha-api.railway.app"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+# API Keys — NEVER commit these
+src/config/secrets.ts
+
+# Expo
+node_modules/
+.expo/
+dist/
+web-build/
+.expo-shared/
+
+# Build artifacts
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# OS files
+.DS_Store
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Environment
+.env
+.env.local
+.env.*.local
